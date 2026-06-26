@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="020f68e1-406b-4819-a17d-9e5770acf6c7" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="JupyterTrust" id="2cd921eb-4ed9-44f9-ad1b-1a4d3dd03f65" />
+  <component name="ProjectId" id="1X4JQQTvhBFQYOVtBcxJdmskHES" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../DigitalDataSecurityThroughWaterMark" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\nagas\PycharmProjects\ECommerce\templates" />
+      <recent name="C:\Users\nagas\PycharmProjects\ECommerce\ecommerceapp" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ECommerce" type="Python.DjangoServer" factoryName="Django server">
+      <module name="ECommerce" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="ECommerce.settings" />
+      </envs>
+      <option name="SDK_HOME" value="C:\Users\nagas\AppData\Local\Programs\Python\Python37\python.exe" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="020f68e1-406b-4819-a17d-9e5770acf6c7" name="Default Changelist" comment="" />
+      <created>1580299418743</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1580299418743</updated>
+      <workItem from="1580299425972" duration="4759000" />
+      <workItem from="1580442342854" duration="123000" />
+      <workItem from="1580474561027" duration="4603000" />
+      <workItem from="1580538020731" duration="1953000" />
+      <workItem from="1580543458169" duration="10392000" />
+      <workItem from="1580707823255" duration="4200000" />
+      <workItem from="1580715483822" duration="610000" />
+      <workItem from="1580787139187" duration="1297000" />
+      <workItem from="1580830985041" duration="111000" />
+      <workItem from="1581491314142" duration="1450000" />
+      <workItem from="1582188921082" duration="377000" />
+      <workItem from="1582205294237" duration="618000" />
+      <workItem from="1582364454547" duration="674000" />
+      <workItem from="1582529172083" duration="1413000" />
+      <workItem from="1582986647612" duration="649000" />
+      <workItem from="1583115376342" duration="24000" />
+      <workItem from="1583215890740" duration="779000" />
+      <workItem from="1583217828667" duration="1302000" />
+      <workItem from="1583219743557" duration="27000" />
+      <workItem from="1583229287249" duration="1136000" />
+      <workItem from="1583304118044" duration="590000" />
+      <workItem from="1583306262517" duration="500000" />
+      <workItem from="1583815328379" duration="1454000" />
+      <workItem from="1583928823093" duration="1009000" />
+      <workItem from="1583930586371" duration="27000" />
+      <workItem from="1621925937145" duration="679000" />
+      <workItem from="1621936142526" duration="1510000" />
+      <workItem from="1621937952874" duration="1792000" />
+      <workItem from="1621939770668" duration="1817000" />
+      <workItem from="1621941614841" duration="3540000" />
+      <workItem from="1621959424899" duration="696000" />
+      <workItem from="1623463844294" duration="1546000" />
+      <workItem from="1623673700434" duration="17000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
